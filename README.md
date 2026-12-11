@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://mark.sylphx.com/api/v1/mark/hero?type=waving&theme=grape&text=It's-a-me,%20Gabriel!&desc=IT%20Consultant%20%7C%20Full%20Stack%20Developer%20%7C%20Tech%20Educator%20%26%20Accessibility%20Advocate&descFontSize=16" width="80%" alt="Gabriel Rovesti header"/>
+<img src="https://mark.sylphx.com/api/v1/mark/hero?type=waving&theme=grape&text=It's-a-me,%20Gabriel!&desc=IT%20Consultant%20%7C%20Full%20Stack%20Developer%20%7C%20Tech%20Educator%20%26%20Accessibility%20Advocate&descFontSize=16" width="100%" alt="Gabriel Rovesti header"/>
 <br><br>
 <a href="https://gabrielrovesti.github.io/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio"/></a>
 <a href="https://gabrielrovesti.github.io/docs/CV%20Gabriel%20Rovesti_English.pdf" target="_blank"><img src="https://img.shields.io/badge/Download_CV-000000?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white" alt="Download CV"/></a>
@@ -22,21 +22,19 @@ Currently working as IT Consultant at **Technology Reply**, building microservic
 
 ### 🛠️ Tech Stack
 
-<div>
-  <img src="https://skillicons.dev/icons?i=java,spring,python,c,cpp,js,ts,react,angular,docker,kubernetes,aws,git&perline=13" alt="Core Tech Stack" />
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,python,c,cpp,ts,angular,react,kubernetes,docker,aws,jenkins,postgres,mongodb&perline=14" alt="Core Tech Stack" />
 </div>
 
 <details>
-  <summary><b>👉 Click here to view the full Tech Stack</b></summary>
+  <summary><b>👉 Click here to view the complete Tech Stack & Tools</b></summary>
   <br>
   <ul>
-    <li><b>Core Languages:</b> Java, Python, C, C++, JavaScript, TypeScript, Rust, Solidity</li>
-    <li><b>Functional & Academic:</b> Kotlin, Dart, Go, F#, Elixir, Typst, MATLAB</li>
-    <li><b>Frontend & Mobile:</b> HTML, CSS, React, Angular, Flutter, React Native, Bootstrap</li>
-    <li><b>Backend & Data:</b> Spring Boot, .NET, MySQL, PostgreSQL, MongoDB, Redis, Neo4j</li>
-    <li><b>DevOps & Cloud:</b> Docker, Kubernetes, AWS, GCP, Jenkins, Grafana, Splunk, IBM Instana</li>
-    <li><b>AI & Research:</b> TensorFlow, GraphQL, Arduino, MCP, AI Agents, WebAssembly</li>
-    <li><b>Accessibility:</b> WCAG 2.2, ARIA, Section 508, W3C</li>
+    <li><b>Backend & Architecture:</b> Java, Spring Boot, Microservices, Python, FastAPI, C/C++, SQL, Distributed Systems.</li>
+    <li><b>Cloud & DevOps:</b> Kubernetes, Docker, AWS, GCP, Jenkins, CI/CD, Grafana, Splunk, IBM Instana, Neo4j, MongoDB.</li>
+    <li><b>Frontend & Mobile:</b> TypeScript, JavaScript, React, Angular, React Native, HTML, CSS.</li>
+    <li><b>AI & Research:</b> Agentic AI, RAG, MCP, Claude Code, GitHub Copilot, TensorFlow, WebAssembly.</li>
+    <li><b>Accessibility & Standards:</b> WCAG 2.2, ARIA, Section 508, W3C, Assistive Technologies.</li>
   </ul>
 </details>
 
@@ -44,78 +42,54 @@ Currently working as IT Consultant at **Technology Reply**, building microservic
 
 ### 🎯 Experience
 
-#### 🚀 Industry
-**IT Consultant** | Technology Reply, Padua *(2025 – Present)*
-* Backend microservices for Generali insurance group, Java BE and Spring Boot migrations.
-* Kubernetes/Jenkins/Docker, Oracle SQL, AWS, incident management via BMC Helix.
-* Observability with Grafana, Splunk & IBM Instana.
+**IT Consultant** @ Technology Reply *(2025 – Present)*
+> Backend microservices for Generali insurance group, Java BE and Spring Boot migrations.
+> • Kubernetes/Jenkins/Docker, Oracle SQL, AWS, incident management via BMC Helix.
+> • Observability with Grafana, Splunk & IBM Instana.
 
-**Private Tutor & IT Consultant** | Freelance *(2016 – 2026)*
-* 10+ years of experience, specialization in DSA/BES/ADHD learners and startup tech advisory.
+**Private Tutor & IT Consultant** @ Freelance *(2016 – 2026)*
+> 10+ years of experience, specialization in DSA/BES/ADHD learners and startup tech advisory.
 
-#### 🎓 Academic
-**Coordination Tutor** | Mathematics Dept., UniPD
-* Managed 15+ tutors for Bachelor's/Master's programs, organized orientation events.
-**Didactic Tutor** | UniPD
-* Automata & Formal Languages, OOP, Computability Theory.
-**Lecturer, Systems & Networks** | ITIS Galileo Ferraris, Padua
-* Taught theory and lab sessions to 3rd and 4th-year high school classes.
-**Inclusion Tutor & Accessibility Consultant** | UniPD
-* 350h inclusion support, 150h didactic tutoring, 10+ years private teaching.
+**Academic Roles** @ University of Padua & ITIS Galileo Ferraris
+> • **Coordination Tutor:** Managed 15+ tutors for Bachelor's/Master's programs.
+> • **Didactic Tutor:** Automata & Formal Languages, OOP, Computability Theory.
+> • **Inclusion Tutor & Accessibility Consultant:** 350h inclusion support, exam adaptations (screen readers, braille).
+> • **Lecturer:** Systems & Networks at ITIS Galileo Ferraris.
 
 ---
 
 ### 🚀 Featured Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/gabrielrovesti/AccessibleHub">AccessibleHub</a></h4>
-      <b>M.Sc. Thesis — Mobile Accessibility Toolkit</b><br>
-      React Native app implementing WCAG 2.2, MCAG and WCAG2Mobile guidelines with interactive learning modules.
-      <br><br>
-      <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native"/>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/gabrielrovesti/spring-boot-migration-guide">spring-boot-migration-guide</a></h4>
-      <b>Spring Boot 2.7 → 3.x → 4.x Migration Guide</b><br>
-      Practical migration guide cross-checked against official sources, verified with a working demo app at every stage.
-      <br><br>
-      <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
-      <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring Boot"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/gabrielrovesti/ctrl-verify">ctrl-verify</a></h4>
-      <b>Symbolic Formal Methods</b><br>
-      BDD-based supervisor synthesis (CIF/ESCET) and symbolic model checking of safety/response properties (PyNuSMV/NuSMV).
-      <br><br>
-      <img src="https://img.shields.io/badge/CIF%2FESCET-0052CC?style=flat-square&logoColor=white" alt="CIF/ESCET"/>
-      <img src="https://img.shields.io/badge/PyNuSMV-4B8BBE?style=flat-square&logoColor=white" alt="PyNuSMV"/>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/gabrielrovesti/VerifiedMovies">VerifiedMovies</a></h4>
-      <b>B.Sc. Thesis — Blockchain Authentication</b><br>
-      Verifiable Credentials and Zero-Knowledge Proofs for secure authentication on Ethereum, built during an internship at Sync Lab.
-      <br><br>
-      <img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&logo=ethereum&logoColor=white" alt="Ethereum"/>
-      <img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white" alt="Solidity"/>
-    </td>
-  </tr>
-</table>
+#### [AccessibleHub](https://github.com/gabrielrovesti/AccessibleHub)
+**M.Sc. Thesis — Mobile Accessibility Learning Toolkit**
+> React Native app implementing WCAG 2.2, MCAG and WCAG2Mobile guidelines with interactive learning modules for developers.
+> <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+
+#### [spring-boot-migration-guide](https://github.com/gabrielrovesti/spring-boot-migration-guide)
+**Spring Boot 2.7 → 3.x → 4.x Migration Guide**
+> Practical migration guide cross-checked against official sources, verified with a working demo app at every stage.
+> <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring Boot"/>
+
+#### [ctrl-verify](https://github.com/gabrielrovesti/ctrl-verify)
+**Symbolic Formal Methods for Reactive Systems**
+> BDD-based supervisor synthesis (CIF/ESCET) and symbolic model checking of safety/response properties (PyNuSMV/NuSMV).
+> <img src="https://img.shields.io/badge/CIF%2FESCET-0052CC?style=flat-square&logoColor=white" alt="CIF/ESCET"/> <img src="https://img.shields.io/badge/PyNuSMV-4B8BBE?style=flat-square&logoColor=white" alt="PyNuSMV"/>
+
+#### [VerifiedMovies](https://github.com/gabrielrovesti/VerifiedMovies)
+**B.Sc. Thesis — Blockchain Authentication**
+> Verifiable Credentials and Zero-Knowledge Proofs for secure authentication on Ethereum, built during an internship at Sync Lab.
+> <img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&logo=ethereum&logoColor=white" alt="Ethereum"/> <img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white" alt="Solidity"/>
 
 ---
 
 ### 🎓 Education & Certifications
 
 **M.Sc. Computer Science** | University of Padua *(2023 – 2025)* · **104/110**
-> *Thesis: Designing an accessibility learning toolkit — bridging the gap between guidelines and implementation.*
+> *Thesis: Designing an accessibility learning toolkit.*
 > 🏆 Top 50 STEM Students (39th, UniPD 23/24)
 
 **B.Sc. Computer Science** | University of Padua *(2020 – 2023)* · **98/110**
-> *Thesis: VerifiedMovies — blockchain-based authentication with ZKP.*
+> *Thesis: VerifiedMovies — blockchain-based authentication.*
 > 🥈 Web Accessibility Competition runner-up
 
 <details>
@@ -123,8 +97,8 @@ Currently working as IT Consultant at **Technology Reply**, building microservic
   <br>
   <ul>
     <li><b>AI & Agentic AI:</b> Anthropic Claude Code & MCP, GitHub Copilot, AI A-Z (Agentic AI, Gen AI & RL), FastAPI.</li>
-    <li><b>Cloud & DevOps:</b> Kubernetes (LFS158), Cilium (LFS146), Apache Flink & Stream Processing, Datadog Kubernetes, Reactive Architecture (Lightbend).</li>
-    <li><b>Data & Security:</b> Neo4j Certified Professional, MongoDB Java Developer, Fortinet NSE 1 & 2, Cisco Cybersecurity & Ethical Hacking.</li>
+    <li><b>Cloud & DevOps:</b> Kubernetes (LFS158), Cilium (LFS146), Apache Flink, Datadog Kubernetes, Reactive Architecture (Lightbend).</li>
+    <li><b>Data & Security:</b> Neo4j Certified Professional, MongoDB Java Developer, Fortinet NSE 1 & 2, Cisco Cybersecurity.</li>
     <li><b>Accessibility:</b> AccessibleEU Technology Design (Standard & Advanced), WCAG.</li>
     <li><b>Languages:</b> English (IELTS C1 - Band 7.5), German (Berlitz A2), Italian (Native).</li>
   </ul>
@@ -134,10 +108,9 @@ Currently working as IT Consultant at **Technology Reply**, building microservic
 
 ### ⚡ Beyond the Code
 
-* 🥋 **Brown belt in Shotokan karate** — nine years of practice.
-* 📕 **Poetry reader and writer** — depth over noise.
-* 🎵 **Musicophile** — funk, soul, Michael Jackson.
-* 🎮 **Retro gaming collector** and game design enthusiast.
+<div align="left">
+  <b>🥋 Brown belt in Shotokan karate</b> &nbsp;·&nbsp; <b>📕 Poetry reader and writer</b> &nbsp;·&nbsp; <b>🎵 Funk, soul & Michael Jackson</b> &nbsp;·&nbsp; <b>🎮 Retro gaming collector</b>
+</div>
 
 ---
 
