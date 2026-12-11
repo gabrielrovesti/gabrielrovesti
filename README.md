@@ -34,7 +34,6 @@
     <kbd>⛓️ Blockchain & DApps</kbd>
     <kbd>🏗️ Software Architecture</kbd>
     <kbd>🤖 AI Agents & MCP</kbd>
-    <kbd>⚗️ Type Systems & Functional PL</kbd>
     <kbd>👨‍🏫 CS Education</kbd>
   </p>
 </div>
@@ -43,72 +42,43 @@
 
 <h2 align="center">🛠️ Tech Stack</h2>
 
-<table align="center" border="0">
-  <tr>
-    <td align="center" width="25%"><b>Core Languages</b><br><img src="https://skillicons.dev/icons?i=java,python,c,cpp,js,ts,rust,solidity" alt="Core Languages" /></td>
-    <td align="center" width="25%"><b>Functional & Academic</b><br><img src="https://skillicons.dev/icons?i=kotlin,dart,go,matlab" alt="Functional Languages" /><br>
-    <img src="https://img.shields.io/badge/F%23-378BBA?style=flat-square&logo=fsharp&logoColor=white" alt="F#"/>
-    <img src="https://img.shields.io/badge/Elixir-4B275F?style=flat-square&logo=elixir&logoColor=white" alt="Elixir"/>
-    <img src="https://img.shields.io/badge/Typst-239DAD?style=flat-square&logo=typst&logoColor=white" alt="Typst"/>
-    </td>
-    <td align="center" width="25%"><b>Frontend & Mobile</b><br><img src="https://skillicons.dev/icons?i=html,css,react,angular,flutter,bootstrap" alt="Frontend Technologies" /></td>
-    <td align="center" width="25%"><b>Backend & Data</b><br><img src="https://skillicons.dev/icons?i=spring,dotnet,mysql,postgres,mongodb,redis" alt="Backend Technologies" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>DevOps & Cloud</b><br><img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,git,jenkins" alt="DevOps Tools" /><br>
-    <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana"/>
-    <img src="https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white" alt="Splunk"/>
-    <img src="https://img.shields.io/badge/IBM_Instana-052FAD?style=flat-square&logo=ibm&logoColor=white" alt="IBM Instana"/>
-    </td>
-    <td align="center"><b>AI & Research</b><br><img src="https://skillicons.dev/icons?i=tensorflow,graphql,arduino,sass" alt="AI & Research" /><br>
-    <img src="https://img.shields.io/badge/MCP-7C3AED?style=flat-square&logoColor=white" alt="Model Context Protocol"/>
-    <img src="https://img.shields.io/badge/AI_Agents-10B981?style=flat-square&logoColor=white" alt="AI Agents"/>
-    <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white" alt="WASM"/>
-    </td>
-    <td align="center"><b>Accessibility & Standards</b><br>
-      <img src="https://img.shields.io/badge/WCAG_2.2-005A9C?style=flat-square&logoColor=white" alt="WCAG 2.2"/>
-      <img src="https://img.shields.io/badge/ARIA-FF5722?style=flat-square&logoColor=white" alt="ARIA"/>
-      <img src="https://img.shields.io/badge/Section_508-0066CC?style=flat-square&logoColor=white" alt="Section 508"/>
-      <img src="https://img.shields.io/badge/W3C-005A9C?style=flat-square&logo=w3c&logoColor=white" alt="W3C"/>
-    </td>
-    <td align="center">
-      <b>Languages Spoken</b><br>
-      <img src="https://img.shields.io/badge/Italian-C2-3CB371?style=flat-square" alt="Italian C2"/>
-      <img src="https://img.shields.io/badge/English-C1-3B82F6?style=flat-square" alt="English C1"/><br>
-      <img src="https://img.shields.io/badge/French-B1-4F46E5?style=flat-square" alt="French B1"/>
-      <img src="https://img.shields.io/badge/Spanish-A2-EC4899?style=flat-square" alt="Spanish A2"/>
-      <img src="https://img.shields.io/badge/German-A2-B848EC?style=flat-square" alt="German A2"/>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,python,c,cpp,js,ts,react,angular,docker,kubernetes,aws,git&perline=13" alt="Core Tech Stack" />
+</div>
+
+<details>
+  <summary align="center"><b>👉 Click here to view the full Tech Stack</b></summary>
+  <br>
+  <div align="center">
+    <b>Core Languages:</b> Java, Python, C, C++, JavaScript, TypeScript, Rust, Solidity<br>
+    <b>Functional & Academic:</b> Kotlin, Dart, Go, F#, Elixir, Typst, MATLAB<br>
+    <b>Frontend & Mobile:</b> HTML, CSS, React, Angular, Flutter, React Native, Bootstrap<br>
+    <b>Backend & Data:</b> Spring Boot, .NET, MySQL, PostgreSQL, MongoDB, Redis, Neo4j<br>
+    <b>DevOps & Cloud:</b> Docker, Kubernetes, AWS, GCP, Jenkins, Grafana, Splunk, IBM Instana<br>
+    <b>AI & Research:</b> TensorFlow, GraphQL, Arduino, MCP, AI Agents, WebAssembly<br>
+    <b>Accessibility:</b> WCAG 2.2, ARIA, Section 508, W3C
+  </div>
+</details>
 
 ---
 
 <h2 align="center">🎯 Experience</h2>
 
-<table align="center" border="0">
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🚀 Industry</h3>
-      <ul>
-        <li><b>IT Consultant</b> — Technology Reply, Padua<br>
-        <i>Backend microservices for Generali insurance group · Java BE and Spring Boot 2,3,4 migrations and implementations · Kubernetes/Jenkins/Docker · Oracle SQL · AWS · incident management via BMC Helix · observability with Grafana, Splunk & IBM Instana</i></li>
-        <li><b>Private Tutor & IT Consultant</b> — Freelance (2016 – 2026)<br>
-        <i>10+ years, specialization in DSA/BES/ADHD learners · startup tech advisory</i></li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🎓 Academic</h3>
-      <ul>
-        <li><b>Coordination Tutor</b> — Mathematics Dept., UniPD</li>
-        <li><b>Didactic Tutor</b> — Automata & Formal Languages, OOP, Computability (UniPD)</li>
-        <li><b>Lecturer, Systems & Networks</b> — ITIS Galileo Ferraris, Padua</li>
-        <li><b>Inclusion Tutor & Accessibility Consultant</b> — UniPD</li>
-      </ul>
-      <p align="center"><i>350h inclusion support · 150h didactic tutoring · 10+ years private teaching</i></p>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <h3>🚀 Industry</h3>
+  <p><b>IT Consultant</b> — Technology Reply, Padua</p>
+  <p><i>Backend microservices for Generali insurance group · Java BE and Spring Boot migrations · Kubernetes/Jenkins/Docker · Oracle SQL · AWS · incident management via BMC Helix · observability with Grafana, Splunk & IBM Instana.</i></p>
+
+  <p><b>Private Tutor & IT Consultant</b> — Freelance (2016 – 2026)</p>
+  <p><i>10+ years, specialization in DSA/BES/ADHD learners · startup tech advisory.</i></p>
+
+  <h3>🎓 Academic</h3>
+  <p><b>Coordination Tutor</b> — Mathematics Dept., UniPD</p>
+  <p><b>Didactic Tutor</b> — Automata & Formal Languages, OOP, Computability (UniPD)</p>
+  <p><b>Lecturer, Systems & Networks</b> — ITIS Galileo Ferraris, Padua</p>
+  <p><b>Inclusion Tutor & Accessibility Consultant</b> — UniPD</p>
+  <p><i>350h inclusion support · 150h didactic tutoring · 10+ years private teaching</i></p>
+</div>
 
 ---
 
@@ -119,42 +89,39 @@
     <td width="50%" valign="top">
       <h3 align="center"><a href="https://github.com/gabrielrovesti/AccessibleHub">AccessibleHub</a></h3>
       <p><b>M.Sc. Thesis — Mobile Accessibility Learning Toolkit</b></p>
-      <p>React Native app implementing WCAG 2.2, MCAG and WCAG2Mobile guidelines with interactive learning modules for developers</p>
-      <div>
+      <p>React Native app implementing WCAG 2.2, MCAG and WCAG2Mobile guidelines with interactive learning modules for developers.</p>
+      <div align="center">
         <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native"/>
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
-        <img src="https://img.shields.io/badge/WCAG_2.2-005A9C?style=flat-square&logoColor=white" alt="WCAG 2.2"/>
       </div>
     </td>
     <td width="50%" valign="top">
-        <h3 align="center"><a href="https://github.com/gabrielrovesti/spring-boot-migration-guide">spring-boot-migration-guide</a></h3>
-        <p><b>Spring Boot 2.7 → 3.x → 4.x Migration Guide</b></p>
-        <p>Practical migration guide cross-checked against official sources, verified with a working demo app at every stage</p>
-        <div>
-          <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
-          <img src="https://img.shields.io/badge/Spring_Boot_3%2F4-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring Boot 3/4"/>
-        </div>
+      <h3 align="center"><a href="https://github.com/gabrielrovesti/spring-boot-migration-guide">spring-boot-migration-guide</a></h3>
+      <p><b>Spring Boot 2.7 → 3.x → 4.x Migration Guide</b></p>
+      <p>Practical migration guide cross-checked against official sources, verified with a working demo app at every stage.</p>
+      <div align="center">
+        <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+        <img src="https://img.shields.io/badge/Spring_Boot_3%2F4-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring Boot 3/4"/>
+      </div>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3 align="center"><a href="https://github.com/gabrielrovesti/ctrl-verify">ctrl-verify</a></h3>
       <p><b>Symbolic Formal Methods for Reactive Systems</b></p>
-      <p>BDD-based supervisor synthesis (CIF/ESCET) and symbolic model checking of safety/response properties (PyNuSMV/NuSMV)</p>
-      <div>
+      <p>BDD-based supervisor synthesis (CIF/ESCET) and symbolic model checking of safety/response properties (PyNuSMV/NuSMV).</p>
+      <div align="center">
         <img src="https://img.shields.io/badge/CIF%2FESCET-0052CC?style=flat-square&logoColor=white" alt="CIF/ESCET"/>
         <img src="https://img.shields.io/badge/PyNuSMV-4B8BBE?style=flat-square&logoColor=white" alt="PyNuSMV"/>
-        <img src="https://img.shields.io/badge/BDD-673AB7?style=flat-square&logoColor=white" alt="BDD"/>
       </div>
     </td>
     <td width="50%" valign="top">
       <h3 align="center"><a href="https://github.com/gabrielrovesti/VerifiedMovies">VerifiedMovies</a></h3>
       <p><b>B.Sc. Thesis — Blockchain Authentication</b></p>
-      <p>Verifiable Credentials and Zero-Knowledge Proofs for secure authentication on Ethereum, built during an internship at Sync Lab</p>
-      <div>
+      <p>Verifiable Credentials and Zero-Knowledge Proofs for secure authentication on Ethereum, built during an internship at Sync Lab.</p>
+      <div align="center">
         <img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&logo=ethereum&logoColor=white" alt="Ethereum"/>
         <img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white" alt="Solidity"/>
-        <img src="https://img.shields.io/badge/ZKP-121D33?style=flat-square&logoColor=white" alt="ZKP"/>
       </div>
     </td>
   </tr>
@@ -164,40 +131,32 @@
 
 <h2 align="center">🎓 Education & Certifications</h2>
 
-<table align="center" border="0">
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">Degrees</h3>
-      <ul>
-        <li>
-          <b>M.Sc. Computer Science</b> — University of Padua (2023–2025)<br>
-          Grade: 104/110 · Major: Internet, Mobile & Security<br>
-          <i>Thesis: Designing an accessibility learning toolkit — bridging the gap between guidelines and implementation</i>
-        </li>
-        <li>
-          <b>B.Sc. Computer Science</b> — University of Padua (2020–2023)<br>
-          Grade: 98/110<br>
-          <i>Thesis: VerifiedMovies — blockchain-based authentication with ZKP</i>
-        </li>
-      </ul>
-      <p align="center"><i>🏆 Top 50 STEM Students (39th, UniPD 23/24) · 🥈 Web Accessibility Competition runner-up</i></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">Certifications</h3>
-        <div align="center" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 10px;">
-          <img src="https://img.shields.io/badge/MCP_Advanced-000000?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic MCP Advanced Topics"/>
-          <img src="https://img.shields.io/badge/MCP_Intro-000000?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic Introduction to MCP"/>
-          <img src="https://img.shields.io/badge/Claude_Code_in_Action-000000?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code in Action"/>
-          <img src="https://img.shields.io/badge/Kubernetes_LFS158-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes LFS158 — Linux Foundation"/>
-          <img src="https://img.shields.io/badge/Datadog_Kubernetes-632CA6?style=for-the-badge&logo=datadog&logoColor=white" alt="Datadog Kubernetes Fundamentals"/>
-          <img src="https://img.shields.io/badge/Lightbend_Reactive-E25A1C?style=for-the-badge&logoColor=white" alt="Lightbend Reactive Architecture"/>
-          <img src="https://img.shields.io/badge/Cisco_Networking-1BA0D7?style=for-the-badge&logoColor=white" alt="Cisco"/>
-          <img src="https://img.shields.io/badge/Berlitz_German_A2-B848EC?style=for-the-badge&logoColor=white" alt="Berlitz German A2"/>
-          <img src="https://img.shields.io/badge/English_C1_IELTS-012169?style=for-the-badge&logoColor=white" alt="English C1 IELTS - 7.5 Band"/>
-        </div>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <h3>Degrees</h3>
+  <p><b>M.Sc. Computer Science</b> — University of Padua (2023–2025) · <i>Grade: 104/110</i><br>
+  <i>Thesis: Designing an accessibility learning toolkit — bridging the gap between guidelines and implementation</i></p>
+  
+  <p><b>B.Sc. Computer Science</b> — University of Padua (2020–2023) · <i>Grade: 98/110</i><br>
+  <i>Thesis: VerifiedMovies — blockchain-based authentication with ZKP</i></p>
+
+  <p><i>🏆 Top 50 STEM Students (39th, UniPD 23/24) · 🥈 Web Accessibility Competition runner-up</i></p>
+</div>
+
+<br>
+
+<details>
+  <summary align="center"><b>👉 Click here to view all Certifications</b></summary>
+  <br>
+  <div align="center" style="max-width: 800px; margin: 0 auto;">
+    <ul style="text-align: left; display: inline-block;">
+      <li><b>AI & Agentic AI:</b> Anthropic Claude Code & MCP, GitHub Copilot, AI A-Z (Agentic AI, Gen AI & RL), FastAPI.</li>
+      <li><b>Cloud & DevOps:</b> Kubernetes (LFS158), Cilium (LFS146), Apache Flink & Stream Processing, Datadog Kubernetes, Reactive Architecture (Lightbend).</li>
+      <li><b>Data & Security:</b> Neo4j Certified Professional, MongoDB Java Developer, Fortinet NSE 1 & 2, Cisco Cybersecurity & Ethical Hacking.</li>
+      <li><b>Accessibility:</b> AccessibleEU Technology Design (Standard & Advanced), WCAG.</li>
+      <li><b>Languages:</b> English (IELTS C1 - Band 7.5), German (Berlitz A2), Italian (Native).</li>
+    </ul>
+  </div>
+</details>
 
 ---
 
@@ -206,7 +165,7 @@
 <div align="center">
   <p>
     <b>🥋 Brown belt in Shotokan karate</b> — nine years of practice &nbsp;·&nbsp;
-    <b>📕 Poetry reader and writer</b> — depth over noise &nbsp;·&nbsp;
+    <b>📕 Poetry reader and writer</b> — depth over noise <br>
     <b>🎵 Musicophile</b> — funk, soul, Michael Jackson &nbsp;·&nbsp;
     <b>🎮 Retro gaming collector</b> and game design enthusiast
   </p>
