@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://mark.sylphx.com/api/v1/mark/hero?type=waving&theme=grape&text=It's-a-me,%20Gabriel!&desc=IT%20Consultant%20%7C%20Full%20Stack%20Developer%20%7C%20Tech%20Educator%20%26%20Accessibility%20Advocate&descFontSize=16" width="50%" alt="Gabriel Rovesti header"/>
+<img src="https://mark.sylphx.com/api/v1/mark/hero?type=waving&theme=grape&text=It's-a-me,%20Gabriel!&desc=IT%20Consultant%20%7C%20Full%20Stack%20Developer%20%7C%20Tech%20Educator%20%26%20Accessibility%20Advocate&descFontSize=16" width="80%" alt="Gabriel Rovesti header"/>
   
 <br><br>
 <a href="https://gabrielrovesti.github.io/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio"/></a>
