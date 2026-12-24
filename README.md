@@ -50,6 +50,6 @@ Before that I taught networking and the theory of computation, and set up screen
 📕 **Poetry.** Years of poems on Instagram, each paired with a piece of music.<br>
 🥋 **Karate.** Nine years of Shotokan, up to brown belt.<br>
 🌍 **Wikipedia.** Writing and translating, from small Italian towns to Rice's theorem.<br>
-🎵 **Music.** Funk, soul and Michael Jackson.
+🎵 **Music.** From Michael Jackson, Sade and Stevie Wonder to MF DOOM, Nick Drake and Luigi Tenco.
 
 <img src="./assets/footer.svg" width="100%" alt="Grazie, written in braille.">
