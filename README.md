@@ -4,7 +4,7 @@
   <a href="https://gabrielrovesti.github.io/"><b>Portfolio</b></a> &nbsp;·&nbsp;
   <a href="https://gabrielrovesti.github.io/docs/CV%20Gabriel%20Rovesti_English.pdf"><b>CV</b></a> &nbsp;·&nbsp;
   <a href="https://gabrielrovesti.github.io/notes.html"><b>Notes</b></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/gabriel-rovesti-601404220/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/gabriel-rovesti/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
   <a href="mailto:rovestigabriel@gmail.com"><b>Email</b></a>
 </p>
 
