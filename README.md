@@ -46,9 +46,10 @@ Before that I taught networking and the theory of computation, and set up screen
 
 ## Beyond the code
 
-🥋 **Karate.** Brown belt in Shotokan.<br>
-📕 **Poetry.** Writing and reading, depth over noise.<br>
-🎵 **Music.** Funk, soul and Michael Jackson.<br>
-🎮 **Gaming.** Retro collector and game design enthusiast.
+🎮 **Games.** Retro games and emulators, plus a Switch Lite and, somehow, a Switch 2.<br>
+📕 **Poetry.** Years of poems on Instagram, each paired with a piece of music.<br>
+🥋 **Karate.** Nine years of Shotokan, up to brown belt.<br>
+🌍 **Wikipedia.** Writing and translating, from small Italian towns to Rice's theorem.<br>
+🎵 **Music.** Funk, soul and Michael Jackson.
 
 <img src="./assets/footer.svg" width="100%" alt="Grazie, written in braille.">
