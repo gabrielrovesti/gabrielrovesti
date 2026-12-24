@@ -46,7 +46,7 @@ Before that I taught networking and the theory of computation, and set up screen
 
 ## Beyond the code
 
-🎮 **Games.** Retro games and emulators, plus a Switch Lite and, somehow, a Switch 2.<br>
+🎮 **Games.** Retro games and emulators, plus a Switch Lite and, somehow, a Switch 2. All-time favourites: *Super Metroid*, *Symphony of the Night*, *Final Fantasy VIII* and *Crash Team Racing*.<br>
 📕 **Poetry.** Years of poems on Instagram, each paired with a piece of music.<br>
 🥋 **Karate.** Nine years of Shotokan, up to brown belt.<br>
 🌍 **Wikipedia.** Writing and translating, from small Italian towns to Rice's theorem.<br>
