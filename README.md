@@ -3,52 +3,46 @@
 <p align="center">
   <a href="https://gabrielrovesti.github.io/"><b>Portfolio</b></a> &nbsp;·&nbsp;
   <a href="https://gabrielrovesti.github.io/docs/CV%20Gabriel%20Rovesti_English.pdf"><b>CV</b></a> &nbsp;·&nbsp;
+  <a href="https://gabrielrovesti.github.io/notes.html"><b>Notes</b></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/gabriel-rovesti-601404220/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
   <a href="mailto:rovestigabriel@gmail.com"><b>Email</b></a>
 </p>
 
 ## Ciao, I'm Gabriel
 
-IT Consultant, Full Stack Developer, Tech Educator and Accessibility Advocate.
+I'm an IT consultant at Technology Reply in Padua and application lead for three systems at an insurance group. Most days that means Java, Spring Boot, and moving services from Docker Swarm to Kubernetes.
 
-**By day**, I build enterprise microservices and architect cloud solutions.<br>
-**By calling**, I teach Computer Science to university and high school students.<br>
-**By obsession**, I make sure everything I build is accessible and inclusive.
+Before that I taught networking and the theory of computation, and set up screen readers and braille displays for blind students.
 
-I love bridging complex backend engineering and human-centred design. When I'm not migrating legacy systems to Kubernetes or developing GenAI agents, you'll find me writing LaTeX notes, optimising accessibility toolkits or teaching automata theory.
-
-> Building software that works for everyone isn't a nice-to-have. It's the job.
+**Studying computer science?** My notes are free: [7,310 pages, by year and course](https://gabrielrovesti.github.io/notes.html).
 
 ## Selected work
 
 | Project | What it does |
 | :--- | :--- |
-| **[AccessibleHub](https://github.com/gabrielrovesti/AccessibleHub)** | Teaches mobile accessibility through runnable examples |
-| **[spring-boot-migration-guide](https://github.com/gabrielrovesti/spring-boot-migration-guide)** | Spring Boot 2.7 to 3.x and 4.x, with a demo at every step |
-| **[web-sentinel](https://github.com/gabrielrovesti/web-sentinel)** | Audits any page for security and WCAG issues |
-| **[ctrl-verify](https://github.com/gabrielrovesti/ctrl-verify)** | Supervisor synthesis and symbolic model checking |
+| **[fixpoint](https://github.com/gabrielrovesti/fixpoint)** | Knows what a program can do without running it |
+| **[AccessibleHub](https://github.com/gabrielrovesti/AccessibleHub)** | Teaches mobile developers accessibility by example |
+| **[ctrl-verify](https://github.com/gabrielrovesti/ctrl-verify)** | Checks that a system never goes wrong, or shows how it does |
+| **[spring-boot-migration-guide](https://github.com/gabrielrovesti/spring-boot-migration-guide)** | What breaks between Spring Boot 2.7, 3 and 4 |
+| **[web-sentinel](https://github.com/gabrielrovesti/web-sentinel)** | Audits a web page without sending it anywhere |
+
+<details>
+<summary><b>Down the rabbit hole</b></summary>
+
+- **Languages:** an [ML interpreter](https://github.com/gabrielrovesti/TinyML-Interpreter) in F#, a [compiler](https://github.com/gabrielrovesti/mini-compiler) in C, [type theory](https://github.com/gabrielrovesti/mltt-padova) in Agda
+- **Security:** attack and defence on a simulated [CAN bus](https://github.com/gabrielrovesti/weepingcan), six attacks on [Modbus](https://github.com/gabrielrovesti/modpwn)
+- **Data and IoT:** [anomaly detection](https://github.com/gabrielrovesti/PredictSense) with TensorFlow, an [IoT platform](https://github.com/gabrielrovesti/mini_astarte) in Elixir
+- **Mobile:** [image filters](https://github.com/gabrielrovesti/FlutterRustImageFX) in Flutter, with Rust compiled to WebAssembly
+
+</details>
 
 ## Toolbox
 
-| | |
+| Where | What |
 | :--- | :--- |
-| **Every day** | Java, Spring Boot, Python, C, C++, TypeScript |
-| **Web** | Angular, React |
-| **Ship and run** | Kubernetes, Docker, AWS, Jenkins |
-| **Data** | PostgreSQL, MongoDB |
-| **Curious about** | Agentic AI, MCP, WCAG 2.2, functional programming, software architecture |
-
-<details>
-<summary><b>Full nerd stats</b></summary>
-
-- **Backend and architecture:** Java, Spring Boot, microservices, Python, FastAPI, C/C++, SQL, distributed systems
-- **Cloud and DevOps:** Kubernetes, Docker, AWS, GCP, Jenkins, CI/CD, Grafana, Splunk, IBM Instana, Neo4j, MongoDB
-- **Frontend and mobile:** TypeScript, JavaScript, React, Angular, React Native, HTML, CSS
-- **AI and research:** agentic AI, RAG, MCP, Claude Code, GitHub Copilot, TensorFlow, WebAssembly
-- **Accessibility and standards:** WCAG 2.2, ARIA, Section 508, W3C, assistive technologies
-- **Academic and functional:** Kotlin, Dart, Go, F#, Elixir, Typst, MATLAB
-
-</details>
+| **At work** | Java, Spring Boot, Angular, Oracle, Kubernetes, Docker, Jenkins, AWS, Grafana, Splunk |
+| **In my projects** | Python, TypeScript, React Native, C, F#, Elixir, Agda, MongoDB |
+| **Exploring** | AI agents, MCP, formal methods |
 
 ## Beyond the code
 
