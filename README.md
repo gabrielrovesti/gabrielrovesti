@@ -1,30 +1,32 @@
-<img src="./assets/header.svg" width="100%" alt="Gabriel Rovesti. Simple (for real). Backend engineer by day, teacher by calling, accessible by obsession. Gabriel is also written in braille.">
+<img src="./assets/header.svg" width="100%" alt="I make complex software simple (for real). Gabriel is also written in braille.">
 
 <p align="center">
-  <a href="https://gabrielrovesti.github.io/"><b>Portfolio</b></a> &nbsp;·&nbsp;
-  <a href="https://gabrielrovesti.github.io/docs/CV%20Gabriel%20Rovesti_English.pdf"><b>CV</b></a> &nbsp;·&nbsp;
+  <a href="https://gabrielrovesti.github.io/"><b>Portfolio</b></a> (<a href="https://gabrielrovesti.github.io/it.html">in italiano</a>) &nbsp;·&nbsp;
+  <a href="https://gabrielrovesti.github.io/docs/CV%20Gabriel%20Rovesti_English.pdf"><b>CV</b></a> (<a href="https://gabrielrovesti.github.io/docs/CV%20Gabriel%20Rovesti.pdf">in italiano</a>) &nbsp;·&nbsp;
   <a href="https://gabrielrovesti.github.io/notes.html"><b>Notes</b></a> &nbsp;·&nbsp;
+  <a href="https://gabrielrovesti.github.io/articles.html"><b>Articles</b></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/gabriel-rovesti/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
   <a href="mailto:rovestigabriel@gmail.com"><b>Email</b></a>
 </p>
 
 ## Ciao, I'm Gabriel
 
-I'm an IT consultant at Technology Reply in Padua and application lead for three systems at an insurance group. Most days that means Java, Spring Boot, and moving services from Docker Swarm to Kubernetes.
+I'm an IT consultant at Technology Reply in Padua and application lead for three Generali systems. Most days that means Java, Spring Boot, and moving services from Docker Swarm to Kubernetes.
 
 Before that I taught networking and the theory of computation, and set up screen readers and braille displays for blind students.
 
-**Studying computer science?** My notes are free: [7,310 pages, by year and course](https://gabrielrovesti.github.io/notes.html).
+**Studying computer science?** My notes are free: [7,310 pages, one book per course](https://gabrielrovesti.github.io/notes.html).
 
 ## Selected work
 
-| Project | What it does |
-| :--- | :--- |
-| **[fixpoint](https://github.com/gabrielrovesti/fixpoint)** | Knows what a program can do without running it |
-| **[AccessibleHub](https://github.com/gabrielrovesti/AccessibleHub)** | Teaches mobile developers accessibility by example |
-| **[ctrl-verify](https://github.com/gabrielrovesti/ctrl-verify)** | Checks that a system never goes wrong, or shows how it does |
-| **[spring-boot-migration-guide](https://github.com/gabrielrovesti/spring-boot-migration-guide)** | What breaks between Spring Boot 2.7, 3 and 4 |
-| **[web-sentinel](https://github.com/gabrielrovesti/web-sentinel)** | Audits a web page without sending it anywhere |
+<p align="center">
+  <a href="https://github.com/gabrielrovesti/fixpoint"><img src="./assets/card-fixpoint.svg" width="250" alt="fixpoint: Knows what a program can do without running it"></a>
+  <a href="https://github.com/gabrielrovesti/AccessibleHub"><img src="./assets/card-accessiblehub.svg" width="250" alt="AccessibleHub: Teaches mobile developers accessibility by example"></a>
+  <a href="https://github.com/gabrielrovesti/ctrl-verify"><img src="./assets/card-ctrl-verify.svg" width="250" alt="ctrl-verify: Checks a system never goes wrong, or shows how it does"></a>
+  <a href="https://github.com/gabrielrovesti/spring-boot-migration-guide"><img src="./assets/card-spring-boot.svg" width="250" alt="spring-boot-migration-guide: What breaks between Spring Boot 2.7, 3 and 4"></a>
+  <a href="https://github.com/gabrielrovesti/web-sentinel"><img src="./assets/card-web-sentinel.svg" width="250" alt="web-sentinel: Audits a web page without sending it anywhere"></a>
+  <a href="https://github.com/gabrielrovesti?tab=repositories"><img src="./assets/card-more.svg" width="250" alt="And many more: Small languages, attacks, proofs and course material"></a>
+</p>
 
 <details>
 <summary><b>Down the rabbit hole</b></summary>
@@ -44,12 +46,15 @@ Before that I taught networking and the theory of computation, and set up screen
 | **In my projects** | Python, TypeScript, React Native, C, F#, Elixir, Agda, MongoDB |
 | **Exploring** | AI agents, MCP, formal methods |
 
-## Beyond the code
+## Here for fun?
 
-🎮 **Games.** Retro games and emulators, plus a Switch Lite and, somehow, a Switch 2. All-time favourites: *Super Metroid*, *Symphony of the Night*, *Final Fantasy VIII* and *Crash Team Racing*.<br>
-📕 **Poetry.** Years of poems on Instagram, each paired with a piece of music.<br>
-🥋 **Karate.** Nine years of Shotokan, up to brown belt.<br>
-🌍 **Wikipedia.** Writing and translating, from small Italian towns to Rice's theorem.<br>
-🎵 **Music.** From Michael Jackson, Sade and Stevie Wonder to MF DOOM, Nick Drake and Luigi Tenco.
+<p align="center">
+  <a href="https://gabrielrovesti.github.io/play.html"><img src="./assets/fun-spritz.svg" width="185" alt="Mix a spritz"></a>
+  <a href="https://gabrielrovesti.github.io/play.html#games"><img src="./assets/fun-game.svg" width="185" alt="Switch on a game"></a>
+  <a href="https://gabrielrovesti.github.io/records.html"><img src="./assets/fun-record.svg" width="185" alt="Put a record on"></a>
+  <a href="https://gabrielrovesti.github.io/records.html#shuffle"><img src="./assets/fun-shuffle.svg" width="185" alt="Shuffle my playlist"></a>
+</p>
 
-<img src="./assets/footer.svg" width="100%" alt="Grazie, written in braille.">
+Away from the keyboard: nine years of Shotokan karate, years of poems on Instagram, and Wikipedia articles on anything from small Italian towns to Rice's theorem.
+
+<img src="./assets/footer.svg" width="100%" alt="Grazie, written in braille, above the skylines of Padua, Ferrara and Bologna.">
